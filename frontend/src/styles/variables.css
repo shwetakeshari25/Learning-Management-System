@@ -1,0 +1,47 @@
+/* Elegant, Warm Beige & Brown Editorial Design Tokens */
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  /* Color Palette - Light Warm Editorial Academic Theme */
+  --bg-primary: hsl(38, 45%, 96%);        /* Cream beige base */
+  --bg-secondary: hsl(38, 30%, 91%);      /* Latte sand body wrapper */
+  --card-bg: rgba(255, 255, 255, 0.85);   /* Warm glass white cards */
+  --card-border: rgba(139, 90, 43, 0.12); /* Latte brown accent borders */
+  --card-border-glow: rgba(139, 90, 43, 0.25);
+  
+  /* Primary & Accent colors */
+  --primary: hsl(21, 31%, 23%);           /* Deep Espresso Brown */
+  --primary-dark: hsl(21, 35%, 15%);
+  --secondary: hsl(17, 54%, 47%);         /* Terracotta Clay */
+  --accent: hsl(39, 85%, 50%);            /* Warm Golden Honey */
+  --accent-secondary: hsl(142, 60%, 35%); /* Soft Sage green */
+  --danger: hsl(354, 64%, 48%);           /* Burnt crimson */
+  
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  --grad-gold: linear-gradient(135deg, hsl(39, 85%, 50%) 0%, hsl(25, 60%, 40%) 100%);
+  --grad-dark: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  --grad-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.6) 100%);
+  
+  /* Text colors */
+  --text-main: hsl(25, 30%, 18%);         /* Dark Cocoa Brown */
+  --text-muted: hsl(25, 12%, 45%);        /* Muted sand gray */
+  --text-dark: hsl(25, 35%, 12%);
+  
+  /* Shadows & Blur effects */
+  --shadow-sm: 0 4px 6px -1px rgba(90, 60, 40, 0.05), 0 2px 4px -1px rgba(90, 60, 40, 0.03);
+  --shadow-lg: 0 10px 25px -5px rgba(90, 60, 40, 0.1), 0 8px 10px -6px rgba(90, 60, 40, 0.1);
+  --shadow-glow: 0 0 15px var(--card-border-glow);
+  --glass-blur: blur(8px);
+  
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  
+  /* Animations */
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
